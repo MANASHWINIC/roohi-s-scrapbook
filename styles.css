@@ -74,3 +74,11 @@ dialog::backdrop{background:#ffffffe6}
 #core{width:56%;height:56%}#wheel.closed #core{width:100%;height:100%}
 #wheel svg{display:block}
 @media(max-width:960px){header{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center}header .brand{grid-area:1/1;margin:0}header #menu{grid-area:1/2;margin:0}header nav.open{grid-area:2/1/3/3;justify-self:start;margin:0}}
+@media(max-width:960px){
+  header nav.open{
+    justify-self:center;
+    margin:0 auto;
+    align-items:center;
+    text-align:center;
+  }
+}
